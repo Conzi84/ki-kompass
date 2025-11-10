@@ -1,0 +1,5 @@
+{
+  "name": "KI & DSGVO Kompass",
+  "description": "A compliance companion for German companies using AI systems, providing an instant overview of DSGVO risks, EU AI Act classification, and ISMS alignment.",
+  "requestFramePermissions": []
+}
